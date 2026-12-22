@@ -2,13 +2,13 @@
 
 Public release artifacts and auto-updater feed for **SuperOutlook** (**Linux x86_64** and **Windows 10/11 x86_64**).
 
-Latest release: **[SuperOutlook v0.8.8](https://github.com/marcus-friction/SuperOutlook-releases/releases/tag/v0.8.8)** ([all releases](https://github.com/marcus-friction/SuperOutlook-releases/releases))
+Latest release: **[SuperOutlook v0.8.9](https://github.com/marcus-friction/SuperOutlook-releases/releases/tag/v0.8.9)** ([all releases](https://github.com/marcus-friction/SuperOutlook-releases/releases))
 
 ## Windows 10/11 (x86_64)
 
 Download and run the latest installer:
 
-- **[`SuperOutlook-0.8.8-windows-x86_64-setup.exe`](https://github.com/marcus-friction/SuperOutlook-releases/releases/download/v0.8.8/SuperOutlook-0.8.8-windows-x86_64-setup.exe)**
+- **[`SuperOutlook-0.8.9-windows-x86_64-setup.exe`](https://github.com/marcus-friction/SuperOutlook-releases/releases/download/v0.8.9/SuperOutlook-0.8.9-windows-x86_64-setup.exe)**
 
 What it does:
 
@@ -35,9 +35,9 @@ Installs to `~/.local/lib/superoutlook`, creates `~/.local/bin/superoutlook`, `~
 
 Each [GitHub Release](https://github.com/marcus-friction/SuperOutlook-releases/releases/latest) also publishes:
 
-- [`.AppImage`](https://github.com/marcus-friction/SuperOutlook-releases/releases/download/v0.8.8/SuperOutlook-0.8.8-linux-x86_64.AppImage) (portable; supports silent background in-place replacement)
-- [`.rpm`](https://github.com/marcus-friction/SuperOutlook-releases/releases/download/v0.8.8/SuperOutlook-0.8.8-linux-x86_64.rpm) (Fedora system package; background downloads + SHA-256 verification, applies via `pkexec dnf`)
-- [`.tar.gz`](https://github.com/marcus-friction/SuperOutlook-releases/releases/download/v0.8.8/SuperOutlook-0.8.8-linux-x86_64.tar.gz) (user-space binary archive used by `install.sh` and the background updater)
+- [`.AppImage`](https://github.com/marcus-friction/SuperOutlook-releases/releases/download/v0.8.9/SuperOutlook-0.8.9-linux-x86_64.AppImage) (portable; supports silent background in-place replacement)
+- [`.rpm`](https://github.com/marcus-friction/SuperOutlook-releases/releases/download/v0.8.9/SuperOutlook-0.8.9-linux-x86_64.rpm) (Fedora system package; background downloads + SHA-256 verification, applies via `pkexec dnf`)
+- [`.tar.gz`](https://github.com/marcus-friction/SuperOutlook-releases/releases/download/v0.8.9/SuperOutlook-0.8.9-linux-x86_64.tar.gz) (user-space binary archive used by `install.sh` and the background updater)
 
 ### Uninstall (Linux)
 
